@@ -1,11 +1,3 @@
-# ============================================================
-# BancoLinksIPTV
-# Formato: Nome | URL
-# Uma URL por linha. O número no nome diferencia os links do mesmo canal.
-# A ordem das linhas define o índice usado pelas telas do app.
-# Troque a URL na mesma linha. Ao adicionar/remover linhas, revise as telas.
-# ============================================================
-
 [Esportes]
 
 Band Sports1 | https://sinalpublicoetv.vercel.app/?id=bandsports
@@ -108,7 +100,7 @@ Caze TV 3-2 | https://w1.ebtv.lat/caze3
 [Filmes e Séries]
 
 AMC1 | https://sinalpublicoetv.vercel.app/?id=amc
-AMC2 | https://redecanaistv.by/player3/ch.php?canal=amc
+AMC2 | https://redecanaisby.me/canais-de-tv/?canal=amc
 
 AXN1 | https://sinalpublicoetv.vercel.app/?id=axn
 AXN2 | https://w1.ebtv.lat/axn
@@ -130,7 +122,7 @@ Paramount4 | https://sinalpublicoetv.vercel.app/?id=paramountplus
 Sony Channel1 | https://sinalpublicoetv.vercel.app/?id=sonychannel
 Sony Channel2 | https://w1.ebtv.lat/sonychannel
 
-Sony Movies1 | https://redecanaistv.by/player3/ch.php?canal=sonymovies
+Sony Movies1 | https://redecanaisby.me/canais-de-tv/?canal=sonymovies
 
 Space1 | https://sinalpublicoetv.vercel.app/?id=space
 Space2 | https://w1.ebtv.lat/space
@@ -138,7 +130,7 @@ Space3 | https://v1.rdembed.online/space
 
 Star Channel1 | https://w1.ebtv.lat/starchannel
 Star Channel2 | https://w1.ebtv.lat/star_channel_hd
-Star Channel3 | https://redecanaistv.by/player3/ch.php?canal=starchannel
+Star Channel3 | https://redecanaisby.me/canais-de-tv/?canal=starchannel
 
 Studio Universal1 | https://sinalpublicoetv.vercel.app/?id=studiouniversal
 Studio Universal2 | https://w1.ebtv.lat/studiouniversal
@@ -159,54 +151,54 @@ TV Channel Network1 | https://tvchannel.tvr.ovh/video28392/video28392/playlist.m
 
 Universal1 | https://sinalpublicoetv.vercel.app/?id=universaltv
 Universal2 | https://w1.ebtv.lat/universaltv
-Universal3 | https://redecanaistv.by/player3/ch.php?canal=universal
+Universal3 | https://redecanaisby.me/canais-de-tv/?canal=universal
 
 Warner1 | https://sinalpublicoetv.vercel.app/?id=warner
 Warner2 | https://w1.ebtv.lat/warnerchannel
 Warner3 | https://v1.rdembed.online/warnerchannel
-Warner4 | https://redecanaistv.by/player3/ch.php?canal=warner
+Warner4 | https://redecanaisby.me/canais-de-tv/?canal=warner
 
 [HBO]
 
 HBO1 | https://v1.rdembed.online/hbo
 HBO2 | https://w1.ebtv.lat/hbo
 HBO3 | https://sinalpublicoetv.vercel.app/?id=hbo
-HBO4 | https://redecanaistv.by/player3/ch.php?canal=hbo
+HBO4 | https://redecanaisby.me/canais-de-tv/?canal=hbo
 
 HBO 2-1 | https://sinalpublicoetv.vercel.app/?id=hbo2
 HBO 2-2 | https://w1.ebtv.lat/hbo2
 HBO 2-3 | https://v1.rdembed.online/hbo2
-HBO 2-4 | https://redecanaistv.by/player3/ch.php?canal=hbo2
+HBO 2-4 | https://redecanaisby.me/canais-de-tv/?canal=hbo2
 
 HBO Family1 | https://sinalpublicoetv.vercel.app/?id=hbofamily
 HBO Family2 | https://w1.ebtv.lat/hbofamily
 HBO Family3 | https://v1.rdembed.online/hbofamily
-HBO Family4 | https://redecanaistv.by/player3/ch.php?canal=hbofamily
+HBO Family4 | https://redecanaisby.me/canais-de-tv/?canal=hbofamily
 
 HBO Mundi1 | https://w1.ebtv.lat/hbomundi
 HBO Mundi2 | https://v1.rdembed.online/hbomundi
 HBO Mundi3 | https://sinalpublicoetv.vercel.app/?id=hbomundi
-HBO Mundi4 | https://redecanaistv.by/player3/ch.php?canal=hbomundi
+HBO Mundi4 | https://redecanaisby.me/canais-de-tv/?canal=hbomundi
 
 HBO Plus1 | https://sinalpublicoetv.vercel.app/?id=hboplus
 HBO Plus2 | https://w1.ebtv.lat/hboplus
 HBO Plus3 | https://v1.rdembed.online/hboplus
-HBO Plus4 | https://redecanaistv.by/player3/ch.php?canal=hboplus
+HBO Plus4 | https://redecanaisby.me/canais-de-tv/?canal=hboplus
 
 HBO Pop1 | https://w1.ebtv.lat/hbopop
 HBO Pop2 | https://v1.rdembed.online/hbopop
 HBO Pop3 | https://sinalpublicoetv.vercel.app/?id=hbopop
-HBO Pop4 | https://redecanaistv.by/player3/ch.php?canal=hbopop
+HBO Pop4 | https://redecanaisby.me/canais-de-tv/?canal=hbopop
 
 HBO Signature1 | https://sinalpublicoetv.vercel.app/?id=hbosignature
 HBO Signature2 | https://v1.rdembed.online/hbosignature
 HBO Signature3 | https://sinalpublicoetv.vercel.app/?id=hbosignature
-HBO Signature4 | https://redecanaistv.by/player3/ch.php?canal=hbosignature
+HBO Signature4 | https://redecanaisby.me/canais-de-tv/?canal=hbosignature
 
 HBO Xtreme1 | https://sinalpublicoetv.vercel.app/?id=hboxtreme
 HBO Xtreme2 | https://w1.ebtv.lat/hboxtreme
 HBO Xtreme3 | https://v1.rdembed.online/hboxtreme
-HBO Xtreme4 | https://redecanaistv.by/player3/ch.php?canal=hboxtreme
+HBO Xtreme4 | https://redecanaisby.me/canais-de-tv/?canal=hboxtreme
 
 [Infantil]
 
@@ -368,13 +360,13 @@ Discovery Science1 | https://reidoscanais.pro/embed/?id=discoveryscience
 
 Discovery Theater1 | https://canaisnatv.pro/play.php?canal=discoverytheater-1
 
-Canal E1 | https://redecanaistv.by/player3/ch.php?canal=canale
+Canal E1 | https://redecanaisby.me/canais-de-tv/?canal=canale
 
-Food Network1 | https://redecanaistv.by/player3/ch.php?canal=foodnetwork
+Food Network1 | https://redecanaisby.me/canais-de-tv/?canal=foodnetwork
 
-Lifetime1 | https://redecanaistv.by/player3/ch.php?canal=lifetime
+Lifetime1 | https://redecanaisby.me/canais-de-tv/?canal=lifetime
 
-TLC1 | https://redecanaistv.by/player3/ch.php?canal=tlc
+TLC1 | https://redecanaisby.me/canais-de-tv/?canal=tlc
 
 Star Plus1 | https://canaisnatv.pro/play.php?canal=starplus
 Star Plus2 | https://canaisnatv.pro/play.php?canal=starplus2
@@ -382,17 +374,17 @@ Star Plus3 | https://canaisnatv.pro/play.php?canal=starplus3
 
 Nosso Futebol1 | https://v1.rdembed.online/nossofutebol
 
-ESPN1 | https://redecanaistv.by/player3/ch.php?canal=espn
+ESPN1 | https://redecanaisby.me/canais-de-tv/?canal=espn
 
-ESPN 2-1 | https://redecanaistv.by/player3/ch.php?canal=espn2
+ESPN 2-1 | https://redecanaisby.me/canais-de-tv/?canal=espn2
 
-ESPN 3-1 | https://redecanaistv.by/player3/ch.php?canal=espn3
+ESPN 3-1 | https://redecanaisby.me/canais-de-tv/?canal=espn3
 
-ESPN 4-1 | https://redecanaistv.by/player3/ch.php?canal=espn4
+ESPN 4-1 | https://redecanaisby.me/canais-de-tv/?canal=espn4
 
-ESPN 5-1 | https://redecanaistv.by/player3/ch.php?canal=espn5
+ESPN 5-1 | https://redecanaisby.me/canais-de-tv/?canal=espn5
 
-ESPN 6-1 | https://redecanaistv.by/player3/ch.php?canal=espn6
+ESPN 6-1 | https://redecanaisby.me/canais-de-tv/?canal=espn6
 
 ESPN Extra1 | https://canaisnatv.pro/play.php?canal=EspnExtra
 
@@ -400,7 +392,7 @@ Eleven 2-1 | https://v1.rdembed.online/pt_eleven2
 
 Eleven 3-1 | https://v1.rdembed.online/pt_eleven3
 
-SporTV 4-1 | https://redecanaistv.by/player3/ch.php?canal=sportv4
+SporTV 4-1 | https://redecanaisby.me/canais-de-tv/?canal=sportv4
 SporTV 4-2 | https://v1.rdembed.online/pt_sportv4
 
 Globoplay Novelas1 | https://sinalpublicoetv.vercel.app/?id=globoplaynovelas
@@ -437,27 +429,27 @@ Discovery Turbo1 | https://v1.rdembed.online/discoveryturbo
 
 Food Network1 | https://v1.rdembed.online/foodnetwork
 
-Discovery Theater1 | https://redecanaistv.by/player3/ch.php?canal=discoverytheater
+Discovery Theater1 | https://redecanaisby.me/canais-de-tv/?canal=discoverytheater
 
-Discovery Turbo2 | https://redecanaistv.by/player3/ch.php?canal=discoveryturbo
+Discovery Turbo2 | https://redecanaisby.me/canais-de-tv/?canal=discoveryturbo
 
-Discovery World1 | https://redecanaistv.by/player3/ch.php?canal=discoveryworld
+Discovery World1 | https://redecanaisby.me/canais-de-tv/?canal=discoveryworld
 
-GNT1 | https://redecanaistv.by/player3/ch.php?canal=gnt
+GNT1 | https://redecanaisby.me/canais-de-tv/?canal=gnt
 
-History1 | https://redecanaistv.by/player3/ch.php?canal=history
+History1 | https://redecanaisby.me/canais-de-tv/?canal=history
 
-History 2-1 | https://redecanaistv.by/player3/ch.php?canal=history2
+History 2-1 | https://redecanaisby.me/canais-de-tv/?canal=history2
 
 Lifetime1 | https://rdcanais.com/lifetime
 
 TLC1 | https://rdcanais.com/tlc
 
-HGTV1 | https://redecanaistv.by/player3/ch.php?canal=hgtv
+HGTV1 | https://redecanaisby.me/canais-de-tv/?canal=hgtv
 HGTV2 | https://w1.ebtv.lat/hgtv
 HGTV3 | https://v1.rdembed.online/hgtv
 
-Arte 1-1 | https://redecanaistv.by/player3/ch.php?canal=arte1
+Arte 1-1 | https://redecanaisby.me/canais-de-tv/?canal=arte1
 Arte 1-2 | https://rdcanais.com/arte1
 
 [Run Time]
@@ -476,11 +468,11 @@ RunTime Família1 | https://stream.ads.ottera.tv/playlist.m3u8?network_id=5589
 
 [XXX]
 
-Playboy TV1 | https://redecanaistv.by/player3/ch.php?canal=playboytv
+Playboy TV1 | https://redecanaisby.me/canais-de-tv/?canal=playboytv
 
-Sexy Prive1 | https://redecanaistv.by/player3/ch.php?canal=sexprive
+Sexy Prive1 | https://redecanaisby.me/canais-de-tv/?canal=sexprive
 
-Sexy Hot1 | https://redecanaistv.by/player3/ch.php?canal=sexhot
+Sexy Hot1 | https://redecanaisby.me/canais-de-tv/?canal=sexhot
 
 Sexy Extreme1 | https://www.pirilampo.tv/live-tv/sextreme.html
 
@@ -489,3 +481,21 @@ Venus1 | https://www.pirilampo.tv/live-tv/venus.html
 [Licença]
 
 LICENCAIPTV | Weneri Silva Sauro
+
+[OnDemand]
+
+TopFlix | https://top-flix.online/casa/
+
+FilmeFlix TV | https://filmeflix.boats/
+
+ComandoFlix | https://comandoplay.tv/
+
+Assistir | https://assistir-biz.info/
+
+RedeCanais | https://redecanaisby.me/
+
+PobreFlix | https://www.pobreflixtv.now/
+
+[Programação]
+
+ProgramacaoTV | https://meuguia.tv/
